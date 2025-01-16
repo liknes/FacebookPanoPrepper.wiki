@@ -52,7 +52,7 @@ Before uploading to Facebook, you can:
 > If using the Local Web Server option, the viewer will only work while Facebook Pano Prepper is running.
 
 ## File Structure Example
-
+```
 Output Folder/
 └── 2024-01-20_14-30-45/
 ├── 360_MyPanorama.jpg # Upload this to Facebook
@@ -63,6 +63,7 @@ Output Folder/
 ├── MyPanorama_medium.jpg
 └── tiles/ # Only present with Web Server enabled
 └── [tile files]
+```
 
 ## Need Help?
 
